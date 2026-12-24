@@ -1,0 +1,403 @@
+{
+  "slug": "g44_anime_v1",
+  "feishu_title": "《两分半钱白纱布，伍连德怎扑灭百年大鼠疫？》 (G44 伍连德)",
+  "history_note": "1910-1911 哈尔滨肺鼠疫 · 伍氏口罩 · 法国医官梅斯尼六天染疫 · 火车厢隔离 · 正月初二火化两千两百口疫棺 · 十一国专家采纳",
+  "schedule_hint": "Day 5 12-28 (周一) 12:15 或作为新风格第二发（12-26 12:15 接棒李时珍）",
+  "bgm_file": "PerituneMaterial_EpicBattle_Deity.mp3",
+  "bgm_drop_sec": 65.0,
+  "accent_bgr": [
+    110,
+    120,
+    255
+  ],
+  "cover": {
+    "shot": 7,
+    "conflict": "只花两分半钱纱布",
+    "focus": "百年肺鼠疫",
+    "question": "伍连德咋扑灭？",
+    "footer": "1910 · 东北防疫真实档案",
+    "grid_top": 0,
+    "vertical_layout": "standard",
+    "grid_layout": "standard",
+    "footer_y": 1745,
+    "publish_title": "两分半钱白纱布，伍连德怎扑灭鼠疫？",
+    "caption": "只花两分半钱裁块白纱布，31岁的伍连德凭啥四个月扑灭百年肺鼠疫？1910年底东北大鼠疫肆虐，傲慢的法国医官梅斯尼嘲笑纱布口罩没用、不戴口罩硬闯病房，结果仅仅六天染疫身亡。伍连德借火车厢分类隔离，正月初二请旨打破千年禁忌火化两千两百口疫棺，彻底斩灭大疫，这只伍氏口罩更成了现代防护口罩的雏形。部分画面及配音由 AI 制作。",
+    "tags": [
+      "历史故事",
+      "历史动画",
+      "ai原创动画",
+      "伍连德",
+      "真实历史"
+    ],
+    "pinned_comment": "法国首席医官嘲笑白纱布口罩没用，不戴口罩查房6天染肺鼠疫身亡；31岁的伍连德靠两分半钱纱布4个月扑灭百年大鼠疫——这才是真硬核科学家！下一位想看哪位凡人英雄？"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "vo_spoken": "只花两分半钱裁块白纱布，伍连德，怎靠它扑灭百年大鼠疫？",
+      "split_ratio": 0.46,
+      "captions": [
+        {
+          "lines": [
+            [
+              "只花两分半钱裁块白纱布，",
+              "songti",
+              54,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "伍连德，怎靠它",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "扑灭百年大鼠疫？",
+              "calli",
+              82,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Start in immediate dramatic motion: gleaming steel scissors slice swiftly through crisp white surgical gauze as steady gloved hands fold a thick fluffy white cotton pad cleanly inside two gauze layers beside two unmarked silver coins. Fine luminous white cotton fibers catch blazing warm golden oil-lamp backlight while icy midnight-blue frost swirls outside the window. Dynamic macro push-in camera. Audio: crisp cinematic sound effects only — sharp cloth scissor snip, soft fabric rustle, biting winter wind outside, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 2,
+      "vo_spoken": "一九一零年底东北爆发肺鼠疫，染病高烧几天丧命，整座哈尔滨危在旦夕！",
+      "split_ratio": 0.5,
+      "captions": [
+        {
+          "lines": [
+            [
+              "1910年底，东北爆发肺鼠疫，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "染病几天丧命，",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "整座冰城危在旦夕！",
+              "calli",
+              80,
+              "#FF9E9E"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Oppressive sweeping low-angle camera push-in over blizzard-whipped 1910 snowy northern town snow-covered streets and a dark idling steam train. Towering colossally above the frozen skyline, a terrifying translucent storm phantom of swirling pitch-black and deep-crimson dark winter storm mist coils and lunges downward over the shuttered timber roofs as fierce snow and dark miasma whip violently past the camera. Audio: crisp cinematic sound effects only — howling blizzard gale, deep ominous low rumble, distant steam train hiss, NO background music, NO melody, NO speech. All signs and trains strictly blank, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 3,
+      "vo_spoken": "伍连德用显微镜查出真相，病菌顺着呼吸飞沫人传人，他连夜裁纱布夹棉赶制口罩。",
+      "split_ratio": 0.52,
+      "captions": [
+        {
+          "lines": [
+            [
+              "他用显微镜锁定真相：",
+              "songti",
+              50,
+              "#FFFDF5"
+            ],
+            [
+              "病菌顺着呼吸飞沫人传人！",
+              "calli",
+              74,
+              "#FF9E9E"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "连夜裁纱布夹棉，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "赶制防护口罩！",
+              "calli",
+              80,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Dramatic anime push-in inside the frosted lantern-lit 1910 snowy northern town lab: thirty-one-year-old bespectacled Chinese physician the young bespectacled physician in a plain white white medical coat over his dark collar straightens sharply from a gleaming brass microscope as glowing red-amber glowing crimson mist motes shimmer through icy breath mist in the air. With steel resolve flashing behind his round gold-rimmed glasses, he lifts a thick folded double-layer white gauze-and-cotton mask radiating clean warm white light. Clean serene scientific atmosphere. Audio: crisp cinematic sound effects only — brass microscope click, cold gust, crisp cloth snap, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 4,
+      "vo_spoken": "傲慢的法国医官梅斯尼当场冷笑，说鼠疫只靠抓老鼠，戴纱布根本没用！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "法国首席医官梅斯尼冷笑：",
+              "songti",
+              50,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "「鼠疫只靠抓老鼠，",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "戴纱布根本没用！」",
+              "calli",
+              80,
+              "#FF9E9E"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. High-tension dramatic anime camera whip-push across a cold conference table: the tall heavyset French professor with wavy brown hair, upturned brown moustache, gold pince-nez glasses and bare face sneers contemptuously and dismissively brushes the folded white gauze mask off the desk into swirling blue shadow; on the opposite side, composed thirty-one-year-old the young bespectacled physician in dark navy wool coat stands utterly unshaken as bright lightning-cold reflection glints sharply off his round gold glasses. Silent acting, no spoken words. Audio: crisp cinematic sound effects only — sharp wooden desk tap, howling frost wind outside, tense cloth rustle, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 5,
+      "vo_spoken": "他偏不戴口罩硬闯病房查诊，结果仅仅六天，就染上肺鼠疫身亡！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "他偏不戴口罩硬闯病房——",
+              "songti",
+              54,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "结果仅仅六天，",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "染上肺鼠疫身亡！",
+              "calli",
+              84,
+              "#FF9E9E"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Explosive dramatic dolly push-in: the arrogant bare-faced moustached French professor throws open heavy timber hospital doors and steps straight into an overwhelming dark swirling storm of eerie crimson-black icy dark winter storm mist surging out from the dim corridor; cold mist swallows the doorway while an untouched folded white gauze mask and his dropped gold pince-nez glasses glint eerily on the icy table in dramatic shadow. Atmospheric theatrical shadow symbolism. Audio: crisp cinematic sound effects only — heavy wooden doors crashing open, deep dramatic icy wind surge, hollow metallic clink of glasses, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 6,
+      "vo_spoken": "惨痛教训瞬间镇住全场，全城戴紧伍氏口罩，他更借火车厢分类做隔离！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "惨痛教训瞬间镇住全场！",
+              "calli",
+              76,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "全城戴紧伍氏口罩，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "调来火车厢分类隔离！",
+              "calli",
+              76,
+              "#FFE08C"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Heroic sweeping low-angle anime crane shot along a snow-covered 1910 snowy northern town railway siding under dramatic breaking winter sunbeams. Wearing his thick white gauze-and-cotton mask tied tight and gold-rimmed glasses, thirty-one-year-old the young bespectacled physician in his billowing dark navy overcoat raises one gloved hand commanding orderly rows of masked medics and townsfolk beside a massive gleaming line of dark-green wooden train boxcars glowing warmly with sheltered lanterns in every window. Audio: crisp cinematic sound effects only — crisp snowy footsteps, billowing heavy overcoat wind, metallic railway clank, NO background music, NO melody, NO speech. All boxcars strictly unmarked, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 7,
+      "vo_spoken": "可严寒冻土无法深埋，两千两百口疫棺随时扩散，他请旨打破千年禁忌，征月初二烈火焚棺！",
+      "split_ratio": 0.52,
+      "captions": [
+        {
+          "lines": [
+            [
+              "冻土坚硬无法深埋，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "两千两百口疫棺随时扩散！",
+              "calli",
+              74,
+              "#FF9E9E"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "他请旨打破千年禁忌，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "正月初二，烈火焚棺！",
+              "calli",
+              86,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime climax cinema animation matching the supplied frame. Explosive heroic Sakuga-style camera surge across the frozen midnight snowfield: standing firm beside a masked Qing official holding an unrolled blank yellow silk scroll with a plain red square seal, masked thirty-one-year-old the young bespectacled physician's eyes flash with blazing golden firelight as he sweeps his gloved arm decisively forward. Across the distant snowy plain, neat rows of sealed snow-dusted timber chests erupt into a colossal towering golden-orange purifying bonfire that blasts skyward, shattering the towering dark-crimson dark crimson storm clouds into blinding golden sparks and clean dawn light. Solemn majestic golden dawn light. Audio: crisp cinematic sound effects only — roaring colossal bonfire ignition, thunderous shockwave crack, swirling golden embers, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 8,
+      "vo_spoken": "短短四个月，这场席卷东北的百年大鼠疫，竟被彻底扑灭！",
+      "split_ratio": 0.5,
+      "captions": [
+        {
+          "lines": [
+            [
+              "短短四个月——",
+              "calli",
+              82,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "席卷东北的百年大鼠疫，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "被彻底扑灭！",
+              "calli",
+              84,
+              "#FFE08C"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical warm anime cinema animation matching the supplied frame. Sweeping uplifting crane shot as brilliant golden spring sunrise breaks across clearing blue skies over peaceful snow-melting snowy northern town rooftops, the last dark shadows dissolving into sparkling sunlit air. Standing on a high wooden balcony with his dark navy overcoat fluttering gently, thirty-one-year-old the young bespectacled physician slowly unties and lowers his white gauze mask, gazing out over the saved awakening city with quiet profound relief as warm golden sunbeams wash over his face and glasses. Audio: crisp cinematic sound effects only — gentle spring breeze, distant melting snow drips, soft peaceful morning air, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 9,
+      "vo_spoken": "十一国专家震撼采纳，这只两分半钱的伍氏口罩，成了现代防护口罩的雏形！",
+      "split_ratio": 0.46,
+      "captions": [
+        {
+          "lines": [
+            [
+              "十一国专家震撼采纳！",
+              "calli",
+              78,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "两分半钱的伍氏口罩，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "成了现代口罩雏形！",
+              "calli",
+              78,
+              "#FFE08C"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical anime cinema animation matching the supplied frame. Majestic slow push-in inside a grand 1911 sunlit timber conference hall bathed in warm golden skylight rays. Rows of international medical delegates rise in respectful standing ovation toward composed thirty-one-year-old the young bespectacled physician standing tall at the wooden podium; the camera glides smoothly down onto a clean folded double-layer white gauze-and-cotton mask resting reverently on a dark velvet tray catching radiant golden sunbeams and drifting dust motes. Audio: crisp cinematic sound effects only — warm distant hall applause, gentle resonant room air, NO background music, NO melody, NO speech. All banners and papers strictly blank, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 10,
+      "vo_spoken": "一九一一年，三十一岁的伍连德，以凡人之躯挡住黑死瘟疫。真有此事。",
+      "split_ratio": 0.55,
+      "captions": [
+        {
+          "lines": [
+            [
+              "1911年 · 奉天万国鼠疫研究会",
+              "songti",
+              44,
+              "#F5D992"
+            ],
+            [
+              "「以凡人之躯，挡住黑死瘟疫」",
+              "calli",
+              70,
+              "#FFFDF5"
+            ],
+            [
+              "—  真 有 此 事  —",
+              "songti",
+              48,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "finale"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical poetic anime finale cinema animation matching the supplied frame. Slow serene poetic crane pull-back inside a sunlit golden-hour study overlooking peaceful distant snowy northern town spires under glowing sunset clouds. On the dark oak desk rests a single clean folded white gauze-and-cotton mask beside two small unmarked silver coins and a gleaming brass microscope bathed in warm amber sunlight as soft golden dust motes drift gently past the open window. Audio: crisp cinematic sound effects only — gentle warm evening breeze through window, quiet stillness, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    }
+  ]
+}

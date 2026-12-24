@@ -1,0 +1,427 @@
+{
+  "slug": "g43_anime_v1",
+  "feishu_title": "《小时候的白糖丸，为何先喂满月亲儿子？》 (G43 顾方舟)",
+  "history_note": "1960 顾方舟自服并瞒妻喂满月长子试服脊灰活疫苗 · 1962 联手上海信谊药厂借滚元宵冷加工制糖丸 · 2000 世卫认证中国无脊灰",
+  "schedule_hint": "Day 3 12-26 (周六) 12:15 或作为新风格系列第二发",
+  "bgm_file": "PerituneMaterial_EpicBattle.mp3",
+  "bgm_drop_sec": 73.0,
+  "accent_bgr": [
+    255,
+    195,
+    110
+  ],
+  "cover": {
+    "shot": 7,
+    "conflict": "顾方舟亲手试药",
+    "focus": "童年白糖丸",
+    "question": "咋先喂亲儿子？",
+    "footer": "1960 · 《一生一事》真实口述",
+    "grid_top": 0,
+    "vertical_layout": "standard",
+    "grid_layout": "standard",
+    "footer_y": 1745,
+    "publish_title": "小时候的白糖丸，为啥先喂满月亲儿子？",
+    "caption": "小时候人人吃过的甜白糖丸，竟然是病毒学家顾方舟瞒着妻子先喂满月亲儿子试出来的！1960年造出国产脊灰液体疫苗后，他先亲口喝下，再含泪给刚满月的儿子喂服实测，熬过揪心整月观察期。1962年又联手上海信谊药厂借鉴滚元宵冷加工工艺制成奶油葡萄糖白糖丸，2000年中国彻底实现无脊灰，护住亿万孩子奔跑的童年。部分画面及配音由 AI 制作。",
+    "tags": [
+      "历史故事",
+      "历史动画",
+      "ai原创动画",
+      "顾方舟",
+      "白糖丸"
+    ],
+    "pinned_comment": "小时候吃过甜丝丝白糖丸的评论区举个手！为了验证疫苗安全，顾方舟瞒着妻子先喂自己刚满月的亲儿子——这才是真正的国士无双！下一位想看哪位凡人英雄？"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "vo_spoken": "小时候人人吃过的白糖丸，为何，要先喂满月亲儿子？",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "小时候人人吃过的白糖丸，",
+              "songti",
+              54,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "为何要先喂",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "满月亲儿子？",
+              "calli",
+              86,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Start in immediate crystalline motion: a single snow-white creamy round sugar-pill liquid medicine rolls smoothly down a gleaming clear glass spoon and settles at center with sparkling sugar crystals catching warm golden amber rim light against deep midnight-blue bokeh shadows, gentle luminous golden dust motes rising upward. Macro push-in camera. Audio: crisp cinematic sound effects only — delicate glass spoon clink, soft sparkling ambient chime, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 2,
+      "vo_spoken": "五十年代小儿麻痹症肆虐，无数孩童高烧后突然瘫痪，病毒学家顾方舟临危受命！",
+      "split_ratio": 0.5,
+      "captions": [
+        {
+          "lines": [
+            [
+              "50年代小儿麻痹症肆虐，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "无数孩童高烧后瘫痪！",
+              "calli",
+              74,
+              "#9AD8FF"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "病毒学家顾方舟，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "临危受命！",
+              "calli",
+              84,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Moody sweeping low-angle dolly through a dim 1950s cold slate-blue hospital corridor where an ominous translucent icy-blue shadow phantom stretches glowing frost-blue spectral chains down toward tiny empty cloth shoes and small wooden crutches on a bench; cutting forward in motion as thirty-four-year-old bespectacled Chinese virologist the bespectacled scientist in a crisp plain white lab coat strides resolutely through swinging glass doors into a warm sunlit laboratory. Audio: crisp cinematic sound effects only — eerie icy metallic chain rattle, firm brisk footsteps, swinging glass door whoosh, NO background music, NO melody, NO speech. All walls strictly blank, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 3,
+      "vo_spoken": "一九六零年造出液体疫苗，他带头亲口喝下平安无事，可大人有抗体，根本不算数！",
+      "split_ratio": 0.52,
+      "captions": [
+        {
+          "lines": [
+            [
+              "1960年造出液体疫苗，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "他带头亲口喝下！",
+              "calli",
+              78,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "可大人有抗体，",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "根本不算数！",
+              "calli",
+              82,
+              "#9AD8FF"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Dramatic medium anime push-in inside a 1960 laboratory with cool blue shadows and warm golden window sunbeams: surrounded by solemn silent colleagues in white lab coats, thirty-four-year-old the bespectacled scientist with side-parted black hair and thin black-rimmed glasses tilts a small unmarked clear glass beaker and decisively drinks the liquid liquid medicine himself, setting the empty beaker down firmly before lowering his gaze gravely toward a dimly lit empty baby crib shadow. Silent acting, no speech. Audio: crisp cinematic sound effects only — quiet glass beaker set on wood, tense room stillness, soft wind outside, NO background music, NO melody, NO speech. All glassware and papers strictly blank, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 4,
+      "vo_spoken": "必须找没抗体的幼儿实测，他瞒着妻子，抱起了刚满月的亲儿子！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "必须找没抗体的幼儿实测——",
+              "songti",
+              50,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "他瞒着妻子，",
+              "songti",
+              54,
+              "#FFDF9B"
+            ],
+            [
+              "抱起满月亲儿子！",
+              "calli",
+              84,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Deeply emotional slow dramatic push-in inside a quiet rainy 1960 bedroom lit by cool midnight-blue rain outside the window and a single warm golden desk lamp. Leaning solemnly over a wooden crib where his round-cheeked one-month-old baby boy sleeps peacefully in a floral cotton swaddle, thirty-four-year-old the bespectacled scientist in black-rimmed glasses and grey shirt holds a glass dropper with one luminous crystal-clear droplet trembling at the tip, eyes glistening with quiet iron resolve and fatherly sacrifice. Silent acting, no speech. Audio: crisp cinematic sound effects only — gentle night rain tapping glass, quiet solemn breath, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 5,
+      "vo_spoken": "自家孩子不敢喝，怎敢给别人喝？熬过最揪心的整月观察期，孩子们全部平安产生抗体！",
+      "split_ratio": 0.44,
+      "captions": [
+        {
+          "lines": [
+            [
+              "「自家孩子不敢喝，",
+              "calli",
+              74,
+              "#FFD56B"
+            ],
+            [
+              "怎敢给别人喝！」",
+              "calli",
+              78,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "熬过揪心整月观察期，",
+              "songti",
+              50,
+              "#FFFDF5"
+            ],
+            [
+              "孩子们全平安产生抗体！",
+              "calli",
+              74,
+              "#FFE08C"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Uplifting luminous camera arc: as the gentle liquid medicine drop lands, a radiant warm golden protective aura blossoms softly over the peaceful baby boy kicking healthy legs in the crib while warm sunrise light sweeps across the observation room, dissolving icy-blue shadows into golden morning dust; bespectacled the bespectacled scientist and fellow young lab colleagues holding their own smiling healthy toddlers break into tearful relieved smiles. Silent acting, no speech. Audio: crisp cinematic sound effects only — soft luminous golden chime shimmer, warm morning breeze, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 6,
+      "vo_spoken": "可推广时撞上天大难题，药水一离冷柜很快失效，农村没冰箱，喂药又容易洒掉！",
+      "split_ratio": 0.5,
+      "captions": [
+        {
+          "lines": [
+            [
+              "推广却撞上天大难题：",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "药水一离冷柜就失效！",
+              "calli",
+              74,
+              "#9AD8FF"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "农村没冰箱，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "喂药又极易洒掉！",
+              "calli",
+              76,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Fast tense anime camera glide across a scorching dusty rural summer road: inside a jolting wooden transport box, clear ice blocks crack and melt rapidly into sloshing water around unmarked glass liquid medicine vials under glaring summer heat haze; in the background courtyard, thirty-four-year-old bespectacled the bespectacled scientist furrows his brow anxiously as a spoonful of clear liquid splashes onto dry dusty earth. Audio: crisp cinematic sound effects only — cracking melting ice splash, creaking wooden crate, hot summer cicada wind, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 7,
+      "vo_spoken": "一九六二年他联手上海信谊药厂，借滚元宵的冷加工法子，把活疫苗裹进奶油葡萄糖，搓出耐存放的雪白小糖丸！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "1962年联手上海信谊药厂，",
+              "songti",
+              48,
+              "#FFFDF5"
+            ],
+            [
+              "借「滚元宵」冷加工法子！",
+              "calli",
+              76,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "奶油葡萄糖裹药芯，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "搓出雪白小糖丸！",
+              "calli",
+              84,
+              "#FFE08C"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime climax cinema animation matching the supplied frame. Explosive heroic Sakuga-style anime camera surge inside a gleaming 1962 clean pharmaceutical workshop: bespectacled the bespectacled scientist and a burly white-capped master technician stand triumphant beside a huge tilted polished silver cold-coating pan spinning smoothly without flame. Thousands of radiant snow-white sugar pills tumble and burst upward in swirling clouds of sparkling golden-white milk-powder and glucose light, sending out a blazing warm golden shockwave that shatters translucent icy-blue shadow chains in the background into glittering golden stardust! Audio: crisp cinematic sound effects only — rhythmic metallic pan whirl, cascading sugar crystal shimmer, triumphant golden energy burst, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 8,
+      "vo_spoken": "保温瓶装满糖丸送遍全国，不用打针、入口香甜即化，亿万孩子笑嘻嘻抢着吃！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "保温瓶装满糖丸送遍全国，",
+              "songti",
+              50,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "不用打针、入口香甜，",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "亿万孩子抢着吃！",
+              "calli",
+              82,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical warm anime cinema animation matching the supplied frame. Joyful sunlit anime tracking shot beneath a huge leafy village banyan tree bathed in warm golden afternoon light: a smiling young rural health worker opens a plain unmarked brown thermos flask glowing softly with cool snow-white sugar pills and offers one on a small clean spoon to a beaming little girl; behind her, an excited line of rosy-cheeked village children tiptoe happily forward with bright smiles as golden sunlight filters through swaying leaves. Joyful warm sunlit village atmosphere. Audio: crisp cinematic sound effects only — gentle thermos pop, warm rustling banyan leaves, joyful village breeze, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 9,
+      "vo_spoken": "二零零零年，中国正式宣告实现无己灰，这颗甜了几代人的白糖丸，护住亿万孩子奔跑的童年！",
+      "split_ratio": 0.46,
+      "captions": [
+        {
+          "lines": [
+            [
+              "2000年，中国正式宣告",
+              "songti",
+              50,
+              "#FFFDF5"
+            ],
+            [
+              "实现无脊灰！",
+              "calli",
+              84,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "一颗甜了几代人的白糖丸，",
+              "songti",
+              50,
+              "#FFFDF5"
+            ],
+            [
+              "护住亿万孩子奔跑的童年！",
+              "calli",
+              74,
+              "#FFE08C"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical warm Shinkai-style anime cinema animation matching the supplied frame. Breathtaking wide uplifting crane shot across a vast golden sunlit green meadow and schoolyard under soaring bright blue clouds: dozens of healthy joyful children run freely laughing with arms stretched wide toward the golden sun while translucent icy-blue chains high in the sky dissolve completely into swirling warm golden flower petals and sparkling sunbeams. Audio: crisp cinematic sound effects only — sweeping warm sunlit wind, fluttering leaves, bright open sky ambience, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 10,
+      "vo_spoken": "一生只做一件事，人民科学家顾方舟。真有此事。",
+      "split_ratio": 0.55,
+      "captions": [
+        {
+          "lines": [
+            [
+              "1960 — 2000 · 人民科学家顾方舟",
+              "songti",
+              44,
+              "#F5D992"
+            ],
+            [
+              "「一生只做一件事」",
+              "calli",
+              82,
+              "#FFFDF5"
+            ],
+            [
+              "—  真 有 此 事  —",
+              "songti",
+              48,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "finale"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical poetic anime finale cinema animation matching the supplied frame. Slow deeply moving poetic crane pull-back inside a quiet golden-hour study overlooking a sunlit courtyard of running children below. Seventy-four-year-old silver-haired the bespectacled scientist wearing the same thin black-rimmed glasses rests his kindly hand gently beside a closed completely blank crimson folder and a single glowing snow-white sugar pill resting on a crystal glass spoon, gazing peacefully out the tall sunlit window as warm golden dust motes drift gently across the room. Audio: crisp cinematic sound effects only — gentle warm afternoon breeze through open window, quiet stillness, NO background music, NO melody, NO speech. All folders strictly blank, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    }
+  ]
+}

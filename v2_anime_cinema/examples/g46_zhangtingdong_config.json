@@ -1,0 +1,391 @@
+{
+  "slug": "g46_anime_v1",
+  "feishu_title": "《让人闻风丧胆的剧毒砒霜，咋成白血病特效药？》 (G46 张亭栋)",
+  "history_note": "1971-1979 哈医大一院张亭栋拆解林甸县三味剧毒偏方 · 剥离蟾酥与轻粉 · 锁定毫克级三氧化二砷专克急性早幼粒白血病 · 2000年获国际批准通行全球",
+  "schedule_hint": "Day 8 12-31 (周四) 12:15 或作为“凡人医神宇宙”第三发连击",
+  "bgm_file": "PerituneMaterial_EpicBattle_J.mp3",
+  "bgm_drop_sec": 91.0,
+  "accent_bgr": [
+    190,
+    220,
+    255
+  ],
+  "cover": {
+    "shot": 7,
+    "conflict": "张亭栋拆毒偏方",
+    "focus": "一味剧毒砒霜",
+    "question": "咋治好白血病？",
+    "footer": "1973 · 《黑龙江医药》记载",
+    "grid_top": 0,
+    "vertical_layout": "standard",
+    "grid_layout": "standard",
+    "footer_y": 1745,
+    "publish_title": "剧毒砒霜，咋成了白血病救命特效药？",
+    "caption": "让人闻风丧胆的剧毒砒霜，怎么变成了通行全球的白血病特效药？1971年黑龙江林甸县传出混着砒霜、轻粉、蟾酥三味剧毒的偏方，哈医大一院张亭栋带队拆方单测，踢走飙血压的蟾酥、剥离含汞伤肾的轻粉，将砒霜提纯为毫克级医院处方三氧化二砷注射液，攻克最凶险的急性早幼粒白血病。注：本片所述为医院提纯处方制剂，严禁私服偏方；部分画面及配音由 AI 制作。",
+    "tags": [
+      "历史故事",
+      "历史动画",
+      "ai原创动画",
+      "张亭栋",
+      "真实历史"
+    ],
+    "pinned_comment": "把三味剧毒偏方拆开单测，硬生生把人见人怕的剧毒砒霜提纯成了通行全球的白血病特效药！你以前听说过中国科学家张亭栋教授的这段真实传奇吗？"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "vo_spoken": "让人闻风丧胆的剧毒砒霜，怎么，成了攻克白血病的救命特效药？",
+      "split_ratio": 0.46,
+      "captions": [
+        {
+          "lines": [
+            [
+              "让人闻风丧胆的剧毒砒霜，",
+              "songti",
+              52,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "怎么成了攻克白血病的",
+              "songti",
+              50,
+              "#FFFDF5"
+            ],
+            [
+              "救命特效药？",
+              "calli",
+              84,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Start in immediate high-impact motion: a gleaming brass scoop pours sparkling snow-white glistening snow-white mineral crystals down into swirling clear water inside an unmarked glass beaker; the crystals burst into a dazzling luminous silver-white vortex as a single radiant crystal-clear droplet swells and hangs poised from an unmarked glass pipette tip above against deep midnight-blue shadows and warm golden bokeh. Macro push-in camera. Audio: crisp cinematic sound effects only — crystalline mineral pour, swirling glass liquid shimmer, single crisp water drop, NO background music, NO melody, NO speech. Strictly unmarked glassware, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 2,
+      "vo_spoken": "一九七一年黑龙江林甸县传出治癌偏方，张亭栋打开一看，竟混着砒霜、轻粉和蟾酥三味剧毒！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "1971年黑龙江传出治癌偏方，",
+              "songti",
+              48,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "竟混着砒霜、轻粉、蟾酥",
+              "songti",
+              50,
+              "#FFDF9B"
+            ],
+            [
+              "三 味 剧 毒 ！",
+              "calli",
+              84,
+              "#FF9E9E"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Dramatic anime push-in inside a snowy 1971 northern winter lamplit laboratory: on the wooden table sit three blank porcelain dishes holding white crystals, silvery flakes, and dark-brown dried resin cakes, from which three coiled tendrils of eerie spectral mist—frost-white, cold metallic silver, and dark toxic amber-brown—swirl fiercely upward like three intertwined serpents while forty-year-old bespectacled physician the bespectacled researcher in black half-rim glasses and plain white coat over a dark navy collar studies them with razor-sharp focus. Audio: crisp cinematic sound effects only — rustling paper packet, eerie low hissing vapour, winter wind outside window, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 3,
+      "vo_spoken": "他只认显微镜验血说话，一九七三年试治六名白血病人，异常白细胞竟全降了下来！",
+      "split_ratio": 0.5,
+      "captions": [
+        {
+          "lines": [
+            [
+              "他只认显微镜验血说话！",
+              "calli",
+              74,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "1973年试治6名白血病人，",
+              "songti",
+              50,
+              "#FFFDF5"
+            ],
+            [
+              "异常白细胞全降了下来！",
+              "calli",
+              74,
+              "#FFE08C"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Crisp anime tracking arc inside a 1973 hematology lab lit by warm microscope glow and deep slate-blue shadows: forty-year-old the bespectacled researcher in black half-rim glasses and plain white lab coat over a dark navy collar peers intensely into a gleaming brass-and-black microscope as ethereal luminous white sparks calm a swirling crimson halo around the glass slide, then straightens up holding blank ivory cards marked only with clean downward-sloping red lines (zero digits). Audio: crisp cinematic sound effects only — precise brass focus knob click, crisp paper card flick, soft glowing hum, NO background music, NO melody, NO speech. Strictly zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 4,
+      "vo_spoken": "谁知险情突然爆发，病人打完针血压飙升、头痛欲裂，连用几天，肾脏也跟着受损！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "谁知险情突然爆发！",
+              "calli",
+              78,
+              "#FF9E9E"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "血压飙升、头痛欲裂，",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "肾脏也跟着受损！",
+              "calli",
+              78,
+              "#FF9E9E"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. High-tension rapid anime camera push-in inside a cold blue-shadowed 1970s hospital ward: a bright silver column shoots abruptly upward inside a plain unmarked glass tube with zero numbers, whipping toward a pale young patient in plain blue-white striped pyjamas pressing both hands against his throbbing temples while dark-brown and silvery dark swirling mist flares dangerously around a cloudy test tube held by an alarmed young doctor as bespectacled the bespectacled researcher rushes to the bedside. Dramatic theatrical lighting. Audio: crisp cinematic sound effects only — tense rapid pulse thump, glass test tube rattle, sharp intake of wind, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 5,
+      "vo_spoken": "众人都怕拆散老偏方会失灵，张亭栋偏要拆开单测，一刀砍掉害人飙血压的蟾酥！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "众人怕拆散老偏方会失灵，",
+              "songti",
+              48,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "他偏要拆开单测——",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "先砍掉飙血压的蟾酥！",
+              "calli",
+              80,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Explosive decisive overhead-angled anime sweep across the dark wooden lab bench: forty-year-old the bespectacled researcher in black half-rim glasses and plain white lab coat sweeps his hand powerfully across the bench, slamming the porcelain dish of dark-brown dried dark-brown dried herbal cakes off the lit workspace into deep shadow as a violent burst of warm golden light shatters and banishes the swirling dark-brown dark swirling mist into sparks. Audio: crisp cinematic sound effects only — forceful ceramic slide and heavy wooden lid slam, sharp air shockwave burst, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 6,
+      "vo_spoken": "接着再剥离含汞伤肾的轻粉，最后台面上，竟只剩下那一味剧毒砒霜！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "再剥离含汞伤肾的轻粉——",
+              "songti",
+              52,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "最后台面上，竟只剩下",
+              "songti",
+              50,
+              "#FFDF9B"
+            ],
+            [
+              "那一味剧毒砒霜！",
+              "calli",
+              82,
+              "#E8F4FF"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime cinema animation matching the supplied frame. Dramatic low-angle anime push-in on the glowing laboratory desk: the bespectacled researcher firmly pushes the second porcelain dish of silvery silvery mineral flakes out into cool shadow, dispersing the cold grey mist, leaving ONLY the single center dish of snow-white glistening snow-white mineral crystals blazing like pure starlight under a dramatic golden spotlight beam while his black half-rim glasses gleam sharply. Audio: crisp cinematic sound effects only — crisp porcelain slide, dissolving hiss, rising crystalline resonance hum, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 7,
+      "vo_spoken": "真正救命的，只有这味砒霜！他把砒霜提纯成三氧化二深，严控在毫克级点滴入血，副反应瞬间消失！",
+      "split_ratio": 0.44,
+      "captions": [
+        {
+          "lines": [
+            [
+              "「真正救命的，只有砒霜！」",
+              "calli",
+              78,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "提纯为毫克级三氧化二砷，",
+              "songti",
+              50,
+              "#FFFDF5"
+            ],
+            [
+              "点滴入血，副反应全消！",
+              "calli",
+              74,
+              "#E8F4FF"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical dark-fantasy anime climax cinema animation matching the supplied frame. Explosive heroic Sakuga-style anime camera surge: forty-year-old the bespectacled researcher in black half-rim glasses and plain white lab coat over a dark navy collar raises a single crystal-clear unmarked glass ampoule aloft with piercing glowing determination. Blinding radiant white-and-gold purifying energy beams explode outward from the crystal ampoule, powerfully shattering dark swirling crimson storm clouds behind him into thousands of purified glowing golden-white light motes streaking across the frame! Audio: crisp cinematic sound effects only — thunderous pure energy wave burst, shattering crystalline chime, soaring clean wind, NO background music, NO melody, NO speech. Strictly unmarked ampoule, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 8,
+      "vo_spoken": "一九七九年汇总五十五例临床观察，最凶险的早幼粒型白血病，遇上它竟缓解得最快！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "1979年汇总55例临床观察，",
+              "songti",
+              48,
+              "#FFFDF5"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "最凶险的早幼粒白血病，",
+              "songti",
+              52,
+              "#FFDF9B"
+            ],
+            [
+              "遇上它缓解最快！",
+              "calli",
+              82,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical warm anime cinema animation matching the supplied frame. Serene sunlit slow tracking shot inside a warm peaceful 1979 hospital ward: starting close on a single crystal-clear purified drop falling gently inside a transparent unmarked glass clear glass drip chamber illuminated by morning sunbeams, gliding softly down to the resting young patient in unmarked striped pyjamas breathing peacefully with warm rosy colour returning to his relaxed cheeks under a subtle golden light aura, while bespectacled the bespectacled researcher observes calmly beside him. Peaceful gentle warm sunlight atmosphere. Audio: crisp cinematic sound effects only — gentle rhythmic liquid drop, soft morning breeze, quiet peaceful room, NO background music, NO melody, NO speech. Zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 9,
+      "vo_spoken": "两千年这项发现获国际批准，剧毒砒霜，真成了通形全球的白血病一线特效药！",
+      "split_ratio": 0.48,
+      "captions": [
+        {
+          "lines": [
+            [
+              "2000年获国际临床批准！",
+              "calli",
+              76,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "lower"
+        },
+        {
+          "lines": [
+            [
+              "剧毒砒霜，真成了",
+              "songti",
+              52,
+              "#FFFDF5"
+            ],
+            [
+              "通行全球的白血病特效药！",
+              "calli",
+              74,
+              "#FFE08C"
+            ]
+          ],
+          "pos": "lower"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical warm anime cinema animation matching the supplied frame. Uplifting sweeping camera glide past neat stacks of blank ivory medical folders on a sunlit desk: forty-year-old the bespectacled researcher lifts a clean gleaming glass slide toward the blazing golden afternoon window with a quiet proud smile, while outside in the bright sunlit hospital courtyard the fully recovered rosy-cheeked young man in a neat dark grey jacket strides joyfully down the stone steps waving warmly back toward the window. Audio: crisp cinematic sound effects only — warm sunlit courtyard breeze, fluttering white curtains, soft distant birds, NO background music, NO melody, NO speech. All folders and slides strictly blank, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    },
+    {
+      "id": 10,
+      "vo_spoken": "以毒攻毒，化死神为生机，中国科学家张亭栋。真有此事。",
+      "split_ratio": 0.55,
+      "captions": [
+        {
+          "lines": [
+            [
+              "1973 — 2000 · 中国科学家张亭栋",
+              "songti",
+              44,
+              "#F5D992"
+            ],
+            [
+              "「以毒攻毒，化死神为生机」",
+              "calli",
+              72,
+              "#FFFDF5"
+            ],
+            [
+              "—  真 有 此 事  —",
+              "songti",
+              48,
+              "#FFD56B"
+            ]
+          ],
+          "pos": "finale"
+        }
+      ],
+      "flow_prompt": "Vertical 9:16 theatrical poetic anime finale cinema animation matching the supplied frame. Slow deeply moving poetic crane pull-back inside a quiet golden-sunrise study: now an eighty-eight-year-old kindly silver-haired elder scientist wearing the same black half-rim glasses and a neat dark navy suit gently rests a crystal-clear unmarked glass ampoule beside a small glass dish of white crystals and a closed blank crimson medallion case on the sunlit wooden desk, gazing serenely as warm golden sunrise prism rays stream across floating dust motes. Audio: crisp cinematic sound effects only — quiet gentle glass set-down, warm morning breeze through billowing curtains, NO background music, NO melody, NO speech. Strictly blank cases and vials, zero text, zero letters, zero numbers, no subtitles, no watermarks."
+    }
+  ]
+}
