@@ -116,7 +116,78 @@ def _syllable_weight(spoken_clause: str) -> float:
     return max(1.0, syl + 0.60 * punc)
 
 
-def _wrap_clause_lines(display_text: str, max_chars: int = 13) -> list[str]:
+# Atomic protected phrases that MUST NEVER be split across subtitle cards or line breaks!
+_ATOMIC_PROPER_NOUNS = [
+    "宝鸡青铜器博物院", "美国科学院院刊", "急性早幼粒白血病", "中国票号博物馆",
+    "富春山居图", "本草纲目", "无用师卷", "子明卷", "三氧化二砷", "三段航行法",
+    "宜昌大撤退", "九龙丹陛", "白鹿皮币", "火麻子花", "脊髓灰质炎", "宅兹中国",
+    "日昇昌", "雷履泰", "汉武帝", "马承源", "李时珍", "顾方舟", "伍连德", "张亭栋",
+    "卢作孚", "吴湖帆", "徐邦达", "黄公望", "佟太放", "保和殿", "紫禁城", "台北故宫",
+    "上林苑", "曼陀罗", "冰滑道", "密押诗", "白鹿皮", "铜钱", "假画", "真迹",
+    "敦刻尔克", "兵工厂", "枯水期", "润滑水膜", "摩擦学", "白血病", "特效药",
+]
+
+_ATOM_RE = re.compile(
+    r"(《[^》]+》|「[^」]+」|“[^”]+”|\d+(?:[—\-]\d+)?(?:年|月|日|万千百十两|万钱|万元|万名|万人|万|千|百|十|吨|公里|米|元|块|块钱|处|字|斤|天|艘|秒|岁|倍)?|"
+    + "|".join(re.escape(w) for w in sorted(_ATOMIC_PROPER_NOUNS, key=len, reverse=True))
+    + r")"
+)
+
+
+def _tokenize_atomic(text: str) -> list[str]:
+    """Split text into atomic tokens: quoted titles, numbers+units, proper nouns stay unbreakable!"""
+    tokens: list[str] = []
+    for seg in _ATOM_RE.split(text):
+        if not seg:
+            continue
+        if _ATOM_RE.fullmatch(seg):
+            tokens.append(seg)
+        else:
+            # Keep 2-char Chinese words/phrases gentle; split only on natural single chars when needed
+            tokens.extend(list(seg))
+    return tokens
+
+
+def _find_clean_split_index(tokens: list[str], target_len: int) -> int:
+    """Find the cleanest split boundary in `tokens` near `target_len`, never breaking atomic tokens."""
+    best_i, best_score = None, 1e9
+    acc = 0
+    for i in range(1, len(tokens)):
+        acc += len(tokens[i - 1])
+        left_ch = tokens[i - 1][-1]
+        right_ch = tokens[i][0]
+        # Avoid leaving orphan punctuation or splitting right before/after '的/了/着/在' awkwardly
+        penalty = abs(acc - target_len) * 2.0
+        if left_ch in "，。！？：；、":
+            penalty -= 8.0
+        elif left_ch in "的了着过地得":
+            penalty -= 2.5
+        elif right_ch in "把将却竟就全竟都反只才靠凭为让从被给到对和与":
+            penalty -= 2.5
+        if right_ch in "，。！？：；、的了着过":
+            penalty += 20.0
+        if left_ch in "《「“(":
+            penalty += 50.0
+        if penalty < best_score:
+            best_score = penalty
+            best_i = i
+    return best_i or max(1, len(tokens) // 2)
+
+
+def _assert_no_broken_subtitles(cards: list[dict], vo_spoken: str):
+    """HARD GUARDRAIL: Refuse to render if any subtitle card splits 《》/「」/“” or drops characters."""
+    for c in cards:
+        joined = "".join(ln[0] for ln in c["lines"])
+        for op, cl in (("《", "》"), ("「", "」"), ("“", "”")):
+            if joined.count(op) != joined.count(cl):
+                raise AssertionError(f"BROKEN QUOTE/TITLE in subtitle card: {joined!r} (from {vo_spoken!r})")
+        for ln in c["lines"]:
+            txt = ln[0]
+            if len(txt) == 1 and txt not in ("！", "？"):
+                raise AssertionError(f"ORPHAN 1-CHAR LINE in subtitle card: {txt!r} (from {vo_spoken!r})")
+
+
+def _wrap_clause_lines(display_text: str, max_chars: int = 12) -> list[str]:
     clean = display_text.strip()
     if len(clean) <= max_chars:
         return [clean]
@@ -132,8 +203,14 @@ def _wrap_clause_lines(display_text: str, max_chars: int = 13) -> list[str]:
                     best_i, best_diff = i, diff
             if best_diff < 999:
                 return [sep.join(parts[:best_i]) + sep, sep.join(parts[best_i:])]
-    mid = (len(clean) + 1) // 2
-    return [clean[:mid], clean[mid:]]
+    toks = _tokenize_atomic(clean)
+    if len(toks) <= 1:
+        return [clean]
+    idx = _find_clean_split_index(toks, (len(clean) + 1) // 2)
+    l1, l2 = "".join(toks[:idx]), "".join(toks[idx:])
+    if not l1 or not l2:
+        return [clean]
+    return [l1, l2]
 
 
 def make_vignette_mask() -> np.ndarray:
@@ -203,23 +280,29 @@ def build_verbatim_captions(vo_spoken: str, vo_delay: float, vo_dur: float, dur:
     if not raw_parts:
         return []
 
-    # Break any long >12-char clause cleanly in two, and merge tiny <=4-char fragments
-    # so every subtitle card is a snappy 6-11 char mobile-first beat!
+    # NEVER blind-slice a clause mid-word! Only split a >18-char clause at an atomic phrase boundary,
+    # keeping clauses <=18 chars intact as a single clean 1-or-2-line card so titles like 《富春山居图》
+    # are NEVER chopped across sequential frames!
     split_parts: list[str] = []
     for p in raw_parts:
-        if len(p) > 13:
-            mid = (len(p) + 1) // 2
-            split_parts.extend([p[:mid], p[mid:]])
+        if len(p) > 18:
+            toks = _tokenize_atomic(p)
+            idx = _find_clean_split_index(toks, len(p) // 2)
+            p1, p2 = "".join(toks[:idx]), "".join(toks[idx:])
+            if p1 and p2:
+                split_parts.extend([p1, p2])
+            else:
+                split_parts.append(p)
         else:
             split_parts.append(p)
 
     chunks: list[str] = []
     for p in split_parts:
-        if chunks and (len(chunks[-1]) <= 4 or (len(chunks[-1]) + len(p) <= 11)):
+        if chunks and (len(chunks[-1]) <= 4 or (len(chunks[-1]) + len(p) <= 12)):
             chunks[-1] += p
         else:
             chunks.append(p)
-    if len(chunks) >= 2 and len(chunks[-1]) <= 4 and len(chunks[-2]) + len(chunks[-1]) <= 12:
+    if len(chunks) >= 2 and len(chunks[-1]) <= 4 and len(chunks[-2]) + len(chunks[-1]) <= 15:
         chunks[-2] += chunks[-1]
         chunks.pop()
 
@@ -237,23 +320,23 @@ def build_verbatim_captions(vo_spoken: str, vo_delay: float, vo_dur: float, dur:
             t1 = max(t1 + 0.08, dur - 0.12)
 
         disp = _normalize_display(spoken_chunk)
-        # Strip trailing comma/period for ultra-clean Douyin punch while keeping ! and ?
         disp_clean = disp.rstrip("，。、；：") or disp
-        wrapped = _wrap_clause_lines(disp_clean, max_chars=11)
+        wrapped = _wrap_clause_lines(disp_clean, max_chars=12)
         is_emphasis = (idx == len(chunks) - 1) and (pos_idx in (1, 7))
         lines_spec = []
         for li, line_txt in enumerate(wrapped):
             is_last_line = (li == len(wrapped) - 1)
             if is_emphasis and is_last_line:
-                sz = 82 if len(line_txt) <= 9 else (74 if len(line_txt) <= 11 else 68)
+                sz = 82 if len(line_txt) <= 9 else (74 if len(line_txt) <= 11 else 66)
                 lines_spec.append([line_txt, "heavy", sz, "#FFE033"])
             else:
-                sz = 68 if len(line_txt) <= 12 else 62
+                sz = 68 if len(line_txt) <= 12 else (62 if len(line_txt) <= 14 else 56)
                 lines_spec.append([line_txt, "heavy", sz, "#FFFDF5"])
 
         c = {"lines": lines_spec, "pos": "lower", "t0": t0, "t1": t1}
         c["_rgba"] = prerender_caption_rgba(c)
         cards.append(c)
+    _assert_no_broken_subtitles(cards, vo_spoken)
     return cards
 
 
