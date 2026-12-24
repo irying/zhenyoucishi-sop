@@ -47,6 +47,7 @@ import anime_v2_engine as eng
 SHARED_AUDIO = Path("${COMIC_ROOT:-./comic}/projects/g41_anime_v1/audio")
 FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
 FONT_CALLI = "${SKILL_ROOT:-./zelva-twist-shorts}/assets/fonts/MaShanZheng-Regular.ttf"
+FONT_HEAVY = "${SKILL_ROOT:-./zelva-twist-shorts}/assets/fonts/SourceHanSansSC-Heavy.otf"
 FONT_SONGTI = "/System/Library/Fonts/Supplemental/Songti.ttc"
 
 W, H = 1080, 1920
@@ -151,7 +152,12 @@ _FONT_CACHE = {}
 def get_font(kind: str, size: int) -> ImageFont.FreeTypeFont:
     key = (kind, size)
     if key not in _FONT_CACHE:
-        _FONT_CACHE[key] = ImageFont.truetype(FONT_CALLI, size) if kind == "calli" else ImageFont.truetype(FONT_SONGTI, size, index=0)
+        if kind == "calli":
+            _FONT_CACHE[key] = ImageFont.truetype(FONT_CALLI, size)
+        elif kind == "heavy":
+            _FONT_CACHE[key] = ImageFont.truetype(FONT_HEAVY, size)
+        else:
+            _FONT_CACHE[key] = ImageFont.truetype(FONT_SONGTI, size, index=0)
     return _FONT_CACHE[key]
 
 
@@ -161,39 +167,59 @@ def prerender_caption_rgba(cap_spec: dict) -> np.ndarray:
     draw, gdraw = ImageDraw.Draw(img), ImageDraw.Draw(glow)
     lines = cap_spec["lines"]
     pos = cap_spec.get("pos", "lower")
-    gap = 22 if pos == "finale" else 16
+    gap = 24 if pos == "finale" else 16
     metrics, total_h = [], 0
     for text, kind, size, color in lines:
         font = get_font(kind, size)
-        bb = draw.textbbox((0, 0), text, font=font)
+        sw = 6 if kind == "heavy" else 2
+        if kind == "heavy" and size >= 76:
+            sw = 7
+        bb = draw.textbbox((0, 0), text, font=font, stroke_width=sw)
         tw, th = bb[2] - bb[0], bb[3] - bb[1]
-        metrics.append((text, font, color, tw, th, bb[0], bb[1]))
+        metrics.append((text, kind, font, color, sw, tw, th, bb[0], bb[1]))
         total_h += th
     total_h += gap * (len(lines) - 1)
     y_cur = int(H * (0.56 if pos == "finale" else 0.815) - total_h * 0.5)
-    for text, font, color, tw, th, bx0, by0 in metrics:
+    for text, kind, font, color, sw, tw, th, bx0, by0 in metrics:
         x, y = int((W - tw) * 0.5) - bx0, y_cur - by0
         rgb = tuple(int(color.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
-        gdraw.text((x, y), text, font=font, fill=(*rgb, 145), stroke_width=7, stroke_fill=(*rgb, 80))
-        draw.text((x + 3, y + 4), text, font=font, fill=(8, 6, 14, 210), stroke_width=5, stroke_fill=(8, 6, 14, 210))
-        draw.text((x, y), text, font=font, fill=(*rgb, 255), stroke_width=2, stroke_fill=(15, 10, 22, 235))
+        if pos == "finale" or (kind == "heavy" and sw >= 7):
+            gdraw.text((x, y), text, font=font, fill=(*rgb, 140), stroke_width=sw + 4, stroke_fill=(*rgb, 75))
+        draw.text((x + 3, y + 5), text, font=font, fill=(10, 8, 16, 215), stroke_width=sw + 2, stroke_fill=(10, 8, 16, 215))
+        draw.text((x, y), text, font=font, fill=(*rgb, 255), stroke_width=sw, stroke_fill=(16, 14, 24, 250))
         y_cur += th + gap
-    return np.array(Image.alpha_composite(glow.filter(ImageFilter.GaussianBlur(radius=11)), img))
+    return np.array(Image.alpha_composite(glow.filter(ImageFilter.GaussianBlur(radius=10)), img))
 
 
 def build_verbatim_captions(vo_spoken: str, vo_delay: float, vo_dur: float, dur: float, pos_idx: int) -> list[dict]:
-    """100% VERBATIM syllable-weighted captions derived straight from `vo_spoken`."""
+    """
+    100% VERBATIM syllable-weighted captions — Option A Final Gold Standard:
+    - Regular lines (90%): STRICTLY UNIFORM 68px SourceHanSansSC-Heavy warm-white (#FFFDF5)
+      with crisp 6px dark stroke, snappy 6-11 char single-line chunks (zero eye strain on mobile!).
+    - Only 2 earned emphasis beats (Shot 01 hook & Shot 07 climax twist): 82px bright gold (#FFE033)
+      with 7px stroke (auto-fitted to 74px if >9 chars so it never overflows 1080px).
+    """
     raw_parts = [p for p in re.split(r"(?<=[，。！？：；])", vo_spoken.strip()) if p.strip()]
     if not raw_parts:
         return []
 
-    chunks: list[str] = []
+    # Break any long >12-char clause cleanly in two, and merge tiny <=4-char fragments
+    # so every subtitle card is a snappy 6-11 char mobile-first beat!
+    split_parts: list[str] = []
     for p in raw_parts:
-        if chunks and (len(chunks[-1]) <= 6 or (len(chunks[-1]) + len(p) <= 15)):
+        if len(p) > 13:
+            mid = (len(p) + 1) // 2
+            split_parts.extend([p[:mid], p[mid:]])
+        else:
+            split_parts.append(p)
+
+    chunks: list[str] = []
+    for p in split_parts:
+        if chunks and (len(chunks[-1]) <= 4 or (len(chunks[-1]) + len(p) <= 11)):
             chunks[-1] += p
         else:
             chunks.append(p)
-    if len(chunks) >= 2 and len(chunks[-1]) <= 5 and len(chunks[-2]) + len(chunks[-1]) <= 20:
+    if len(chunks) >= 2 and len(chunks[-1]) <= 4 and len(chunks[-2]) + len(chunks[-1]) <= 12:
         chunks[-2] += chunks[-1]
         chunks.pop()
 
@@ -211,20 +237,19 @@ def build_verbatim_captions(vo_spoken: str, vo_delay: float, vo_dur: float, dur:
             t1 = max(t1 + 0.08, dur - 0.12)
 
         disp = _normalize_display(spoken_chunk)
-        wrapped = _wrap_clause_lines(disp, max_chars=13)
-        # UNIFIED TYPOGRAPHY RULE:
-        # 90% of subtitles stay strictly uniform 50px warm-white Songti (#FFFDF5)!
-        # ONLY 2 earned emphasis beats (Shot 01 opening hook & Shot 07 climax twist) enlarge to gold!
+        # Strip trailing comma/period for ultra-clean Douyin punch while keeping ! and ?
+        disp_clean = disp.rstrip("，。、；：") or disp
+        wrapped = _wrap_clause_lines(disp_clean, max_chars=11)
         is_emphasis = (idx == len(chunks) - 1) and (pos_idx in (1, 7))
         lines_spec = []
         for li, line_txt in enumerate(wrapped):
             is_last_line = (li == len(wrapped) - 1)
-            if is_emphasis and is_last_line and len(line_txt) <= 10:
-                lines_spec.append([line_txt, "calli", 64 if len(line_txt) <= 8 else 58, "#FFD56B"])
-            elif is_emphasis and is_last_line:
-                lines_spec.append([line_txt, "songti", 54, "#FFD56B"])
+            if is_emphasis and is_last_line:
+                sz = 82 if len(line_txt) <= 9 else (74 if len(line_txt) <= 11 else 68)
+                lines_spec.append([line_txt, "heavy", sz, "#FFE033"])
             else:
-                lines_spec.append([line_txt, "songti", 50, "#FFFDF5"])
+                sz = 68 if len(line_txt) <= 12 else 62
+                lines_spec.append([line_txt, "heavy", sz, "#FFFDF5"])
 
         c = {"lines": lines_spec, "pos": "lower", "t0": t0, "t1": t1}
         c["_rgba"] = prerender_caption_rgba(c)
@@ -660,15 +685,15 @@ def push_v24_bundle(proj: Path, include_covers: bool = True):
     qa = out / f"{slug}_v24_qa.jpg"
 
     summary = (
-        f"🏆🎬【V2.5 定稿统一版｜真实史料落版 × 统一字幕字号 × 零重复 × 逐字对齐】{cfg['feishu_title']}\n"
+        f"🏆🎬【终极定稿版 A 档｜68px 暖白特粗黑 × 82px 金字重点 × 三行史料落版】{cfg['feishu_title']}\n"
         "━━━━━━━━━━━━━━\n"
-        "• 五项标准全部定型：\n"
-        "  1️⃣ 片尾 2.4s 居中三行金色「真实史料落版」（年份·出处 / 「灵魂金句」 / — 真 有 此 事 —）\n"
-        "  2️⃣ 全片正文字幕严格统一 50px 暖白宋体，仅首镜悬念与第 7 镜核心高潮 2 处重点放大变金\n"
-        "  3️⃣ 画面 100% 零重复 + 0.00s 强第一屏钩子\n"
-        "  4️⃣ 字幕与口播 100% 一字不差、按音节踩点翻页\n"
-        "  5️⃣ 利落呼吸节奏（1.10x）+ 配乐前静后推只燃一次、绝不聒噪\n"
-        f"• 规格：飞书预览 {feishu.stat().st_size/1e6:.1f}MB｜抖音母版 {master.stat().st_size/1e6:.1f}MB（{master}）"
+        "• 全链路定稿规格：\n"
+        "  1️⃣ 常规字幕严格统一 68px 暖白特粗黑 + 6px 粗描边（手机一眼扫清），仅首镜悬念与第 7 镜高潮变 82px 亮金大字\n"
+        "  2️⃣ 字幕与口播 100% 一字不差、按音节精准快翻\n"
+        "  3️⃣ 0.00s 强第一屏钩子 + 10 镜画面 100% 零重复\n"
+        "  4️⃣ 片尾保留 2.4s 居中三行金色真实史料落版（年份·出处 / 「金句」 / — 真 有 此 事 —）\n"
+        "  5️⃣ 1.10x 利落呼吸节奏 + 前静后推只燃一次电影自然混音\n"
+        f"• 规格：飞书预览 {feishu.stat().st_size/1e6:.1f}MB｜抖音上传母版 {master.stat().st_size/1e6:.1f}MB（{master}）"
     )
     with FeishuBot(bot_hint="YOUR_FEISHU_BOT_HINT") as bot:
         bot.send_text(summary)
