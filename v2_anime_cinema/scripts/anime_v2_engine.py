@@ -634,7 +634,7 @@ def run_covers(proj: Path):
         str(bins[-1]), str(frame),
         cov["conflict"], cov["focus"], cov["question"], cov["footer"],
         str(pkg / "cover_9x16.png"), str(pkg / "cover_3x4.png"),
-        str(cov.get("grid_top", 0)),
+        str(cov.get("grid_top", 240)),
         cov.get("vertical_layout", "standard"),
         cov.get("grid_layout", "standard"),
         str(cov.get("footer_y", 1745)),
