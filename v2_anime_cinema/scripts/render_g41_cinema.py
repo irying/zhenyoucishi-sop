@@ -27,7 +27,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from scipy.ndimage import uniform_filter1d
 from scipy.signal import butter, filtfilt
 
-ROOT = Path("/Users/mario/comic/projects/g41_anime_v1")
+ROOT = Path("${COMIC_ROOT:-./comic}/projects/g41_anime_v1")
 AUDIO_DIR = ROOT / "audio"
 VO_DIR = AUDIO_DIR / "vo_cinema"
 CLIPS_DIR = ROOT / "flow_clips"
@@ -36,7 +36,7 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
 
-FONT_CALLI = "/Users/mario/.gemini/config/skills/zelva-twist-shorts/assets/fonts/MaShanZheng-Regular.ttf"
+FONT_CALLI = "${SKILL_ROOT:-./zelva-twist-shorts}/assets/fonts/MaShanZheng-Regular.ttf"
 FONT_SONGTI = "/System/Library/Fonts/Supplemental/Songti.ttc"
 
 W, H = 1080, 1920

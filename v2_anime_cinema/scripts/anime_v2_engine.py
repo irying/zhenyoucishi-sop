@@ -30,14 +30,14 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from scipy.ndimage import uniform_filter1d
 from scipy.signal import butter, filtfilt
 
-SHARED_AUDIO = Path("/Users/mario/comic/projects/g41_anime_v1/audio")
-SHARED_SFX = Path("/Users/mario/comic/projects/g41_anime_v1/sfx")
+SHARED_AUDIO = Path("${COMIC_ROOT:-./comic}/projects/g41_anime_v1/audio")
+SHARED_SFX = Path("${COMIC_ROOT:-./comic}/projects/g41_anime_v1/sfx")
 FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
 PYVOICE = Path.home() / "TVC/jx_v5_tvc/07_tandian/02_audio/work/.voice_venv/bin/python"
-VOICE_V2 = Path("/Users/mario/.gemini/config/skills/zelva-twist-shorts/scripts/voice_v2.py")
+VOICE_V2 = Path("${SKILL_ROOT:-./zelva-twist-shorts}/scripts/voice_v2.py")
 
-FONT_CALLI = "/Users/mario/.gemini/config/skills/zelva-twist-shorts/assets/fonts/MaShanZheng-Regular.ttf"
-FONT_HEAVY = "/Users/mario/.gemini/config/skills/zelva-twist-shorts/assets/fonts/SourceHanSansSC-Heavy.otf"
+FONT_CALLI = "${SKILL_ROOT:-./zelva-twist-shorts}/assets/fonts/MaShanZheng-Regular.ttf"
+FONT_HEAVY = "${SKILL_ROOT:-./zelva-twist-shorts}/assets/fonts/SourceHanSansSC-Heavy.otf"
 FONT_SONGTI = "/System/Library/Fonts/Supplemental/Songti.ttc"
 
 W, H = 1080, 1920
@@ -61,7 +61,7 @@ def run_vo(proj: Path):
 
     subprocess.run([str(PYVOICE), str(VOICE_V2), str(jobs_path)], check=True)
 
-    sys.path.insert(0, "/Users/mario/.gemini/config/skills/zelva-twist-shorts/scripts")
+    sys.path.insert(0, "${SKILL_ROOT:-./zelva-twist-shorts}/scripts")
     import light_audio as la
 
     vo_dir = proj / "audio" / "vo"
@@ -95,7 +95,7 @@ def run_vo(proj: Path):
 
 
 def run_flow(proj: Path):
-    sys.path.insert(0, "/Users/mario/comic/scripts")
+    sys.path.insert(0, "${COMIC_ROOT:-./comic}/scripts")
     from comic_flow_client import open_flow_session, generate_one_clip_in_page, check_balance
 
     cfg = load_cfg(proj)
@@ -625,10 +625,10 @@ def run_covers(proj: Path):
     cov = cfg["cover"]
     pkg = proj / "output" / "douyin"
     pkg.mkdir(parents=True, exist_ok=True)
-    bins = sorted(Path("/Users/mario/comic/orca_a/.cover-bin").glob("cover-*"))
+    bins = sorted(Path("${COMIC_ROOT:-./comic}/orca_a/.cover-bin").glob("cover-*"))
     if not bins:
-        subprocess.run(["/Users/mario/comic/orca_a/build_cover.sh"], check=True)
-        bins = sorted(Path("/Users/mario/comic/orca_a/.cover-bin").glob("cover-*"))
+        subprocess.run(["${COMIC_ROOT:-./comic}/orca_a/build_cover.sh"], check=True)
+        bins = sorted(Path("${COMIC_ROOT:-./comic}/orca_a/.cover-bin").glob("cover-*"))
     frame = proj / "frames" / f"shot_{cov['shot']:02d}.png"
     subprocess.run([
         str(bins[-1]), str(frame),
@@ -650,7 +650,7 @@ def run_covers(proj: Path):
 
 
 def run_push(proj: Path):
-    sys.path.insert(0, "/Users/mario/Documents/数字人/03_scripts")
+    sys.path.insert(0, "${DH_ROOT:-./digital-human}/03_scripts")
     from dh_feishu import FeishuBot
 
     cfg = load_cfg(proj)
@@ -669,7 +669,7 @@ def run_push(proj: Path):
         f"• 规格：1080×1920 30fps｜飞书预览版 {feishu.stat().st_size/1e6:.1f}MB｜抖音高码率母版 {master.stat().st_size/1e6:.1f}MB（{master}）\n"
         f"• 建议发布排期：{cfg['schedule_hint']}（必勾「AI 生成」声明）"
     )
-    with FeishuBot(bot_hint="home-antigravity") as bot:
+    with FeishuBot(bot_hint="YOUR_FEISHU_BOT_HINT") as bot:
         bot.send_text(summary)
         bot.send_image(qa)
         m_vid = bot.send_video(feishu)

@@ -25,12 +25,12 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from scipy.ndimage import uniform_filter1d
 
-sys.path.insert(0, "/Users/mario/.gemini/config/skills/zelva-twist-shorts/scripts")
+sys.path.insert(0, "${SKILL_ROOT:-./zelva-twist-shorts}/scripts")
 import light_audio as la
 
-SHARED_AUDIO = Path("/Users/mario/comic/projects/g41_anime_v1/audio")
+SHARED_AUDIO = Path("${COMIC_ROOT:-./comic}/projects/g41_anime_v1/audio")
 FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
-FONT_CALLI = "/Users/mario/.gemini/config/skills/zelva-twist-shorts/assets/fonts/MaShanZheng-Regular.ttf"
+FONT_CALLI = "${SKILL_ROOT:-./zelva-twist-shorts}/assets/fonts/MaShanZheng-Regular.ttf"
 FONT_SONGTI = "/System/Library/Fonts/Supplemental/Songti.ttc"
 
 W, H = 1080, 1920

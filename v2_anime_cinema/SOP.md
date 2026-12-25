@@ -61,8 +61,8 @@ V2 不是丢掉「真有此事」的硬核历史故事，而是**把历史人物
 ### Step 3：Google Flow 10 镜真动态（核心避坑实证铁律！）
 运行：
 ```bash
-/Users/mario/Documents/数字人/workbench/.venv/bin/python \
-  /Users/mario/comic/scripts/anime_v2_engine.py flow /Users/mario/comic/projects/<slug>
+${DH_ROOT:-./digital-human}/workbench/.venv/bin/python \
+  ${COMIC_ROOT:-./comic}/scripts/anime_v2_engine.py flow ${COMIC_ROOT:-./comic}/projects/<slug>
 ```
 **三条用血泪验证出的 Flow 100% 过审铁律**：
 1. **严禁在 `flow_prompt` 中出现近现代真实人名与敏感医疗/疫病词**！
@@ -74,8 +74,8 @@ V2 不是丢掉「真有此事」的硬核历史故事，而是**把历史人物
 
 ### Step 4：本机离线旁白（保留自然呼吸停顿！）
 ```bash
-/Users/mario/Documents/数字人/workbench/.venv/bin/python \
-  /Users/mario/comic/scripts/anime_v2_engine.py vo /Users/mario/comic/projects/<slug>
+${DH_ROOT:-./digital-human}/workbench/.venv/bin/python \
+  ${COMIC_ROOT:-./comic}/scripts/anime_v2_engine.py vo ${COMIC_ROOT:-./comic}/projects/<slug>
 ```
 - 生成后必听 `audio/vo/vo_all_preview.wav`，逐字确认零错读；
 - **关键升级（自然呼吸）**：电影混音阶段调用 `cinema_mix_batch.py` 重新抽取缓存音频并把静音压缩阈值从 `compact(18)` 放宽到 **`compact(60)`**，保留真实说话人的换气停顿与语势抑扬，彻底消除机械赶稿感。
@@ -83,8 +83,8 @@ V2 不是丢掉「真有此事」的硬核历史故事，而是**把历史人物
 ### Step 5：电影级自然混音与克制视觉渲染（`cinema_mix` 核心规范）
 运行：
 ```bash
-/Users/mario/Documents/数字人/workbench/.venv/bin/python \
-  /Users/mario/comic/scripts/cinema_mix_batch.py /Users/mario/comic/projects/<slug>
+${DH_ROOT:-./digital-human}/workbench/.venv/bin/python \
+  ${COMIC_ROOT:-./comic}/scripts/cinema_mix_batch.py ${COMIC_ROOT:-./comic}/projects/<slug>
 ```
 **为什么这一步决定“像真电影”还是“像廉价模板”？**
 1. **彻底移除人工贴片音效**：零 `Whoosh`、零人工 `Riser`、零合成心跳、零硬砸金属碎裂声，杜绝刻意突兀感；
@@ -104,8 +104,8 @@ V2 不是丢掉「真有此事」的硬核历史故事，而是**把历史人物
 
 ### Step 6：双封面、全片通看实听质检与飞书交付
 ```bash
-/Users/mario/Documents/数字人/workbench/.venv/bin/python \
-  /Users/mario/comic/scripts/anime_v2_engine.py covers /Users/mario/comic/projects/<slug>
+${DH_ROOT:-./digital-human}/workbench/.venv/bin/python \
+  ${COMIC_ROOT:-./comic}/scripts/anime_v2_engine.py covers ${COMIC_ROOT:-./comic}/projects/<slug>
 ```
 - 必看 `cover_9x16.png` 与 `cover_3x4.png`，确认大字与斜黄条**零遮挡主角眼睛与面部**（必要时调整 `grid_top: 0`）；
 - 必通看实听成片视频与音频（检查节奏、音画贴合、多音字、零画面乱码字），通过后推送飞书。
