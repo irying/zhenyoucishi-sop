@@ -62,6 +62,20 @@ EPISODE_SCORE_MATRIX = {
     "g49_anime_v1":         {"main": "Peritune_Sacred_Rite.mp3",               "drop": 92.0, "outro": "Peritune_Ancient_Gust.mp3",                  "impact": True},
     "g48_anime_v1":         {"main": "Peritune_Kittens_Caprice.mp3",           "drop": 26.0, "outro": "PerituneMaterial_TaishoRoman_Theme2_Piano.mp3", "impact": False},
     "g47_anime_v1":         {"main": "PerituneMaterial_Dramatic5.mp3",         "drop": 46.0, "outro": "PerituneMaterial_Wuxia3_Healing.mp3",        "impact": True},
+    # Batch 2 (6 Blockbuster × Shonen Anime episodes — 100% ZERO score collision across all 16 episodes!)
+    "b2_01_qiantang_anime_v1":    {"main": "PerituneMaterial_Dramatic4.mp3",      "drop": 48.0, "outro": "PerituneMaterial_Piano_Melancholy.mp3",  "impact": True},
+    "b2_02_majun_anime_v1":       {"main": "PerituneMaterial_Folk_Chinese.mp3",   "drop": 42.0, "outro": "PerituneMaterial_Nostalgic.mp3",         "impact": True},
+    "b2_03_yingxian_anime_v1":    {"main": "PerituneMaterial_Strategy.mp3",       "drop": 44.0, "outro": "PerituneMaterial_Guitar_Gentle_an.mp3",  "impact": True},
+    "b2_04_sweetpotato_anime_v1": {"main": "PerituneMaterial_Wuxia2.mp3",         "drop": 46.0, "outro": "PerituneMaterial_Breeze3.mp3",           "impact": True},
+    "b2_05_shenhai_anime_v1":     {"main": "PerituneMaterial_EpicBattle_J.mp3",   "drop": 50.0, "outro": "PerituneMaterial_Guitar_Gentle_an.mp3",  "impact": True},
+    "b2_06_houdebang_anime_v1":   {"main": "PerituneMaterial_Soaring.mp3",        "drop": 46.0, "outro": "PerituneMaterial_Piano_Melancholy.mp3",  "impact": True},
+    # Batch 3 (6 "Mortal Slays 100m Ethereal Monster" episodes — ZERO main-score collision across all 22 episodes!)
+    "b3_01_tuyouyou_anime_v1":    {"main": "PerituneMaterial_Dramatic2.mp3",      "drop": 42.0, "outro": "PerituneMaterial_Guitar_Melancholy.mp3", "impact": True},
+    "b3_02_hairui_anime_v1":      {"main": "PerituneMaterial_EpicBattle_Deity.mp3","drop": 48.0, "outro": "PerituneMaterial_Nostalgic.mp3",        "impact": True},
+    "b3_03_panjixun_anime_v1":    {"main": "PerituneMaterial_EpicBattle.mp3",     "drop": 46.0, "outro": "PerituneMaterial_Breeze3.mp3",           "impact": True},
+    "b3_04_silvervault_anime_v1": {"main": "PerituneMaterial_Dramatic3.mp3",      "drop": 44.0, "outro": "PerituneMaterial_Guitar_Melancholy.mp3", "impact": True},
+    "b3_05_lingqu_anime_v1":      {"main": "PerituneMaterial_Rapid4.mp3",         "drop": 46.0, "outro": "PerituneMaterial_Wuxia3_Healing.mp3",    "impact": True},
+    "b3_06_hongqiqu_anime_v1":    {"main": "PerituneMaterial_BattleField3.mp3",   "drop": 48.0, "outro": "PerituneMaterial_Guitar_Gentle_an.mp3",  "impact": True},
 }
 FONT_CALLI = "${SKILL_ROOT:-./zelva-twist-shorts}/assets/fonts/MaShanZheng-Regular.ttf"
 FONT_HEAVY = "${SKILL_ROOT:-./zelva-twist-shorts}/assets/fonts/SourceHanSansSC-Heavy.otf"
@@ -86,6 +100,20 @@ FIRST_SCREEN_PLAN = {
     "g49_anime_v1": {"mode": "native"},                       # 0.0s = 废品站巨型绿锈青铜尊压秤特写 (零重复!)
     "d04_yichang_anime_v1": {"mode": "native"},               # 0.0s = 惊涛骇浪巨型江岸吊机起吊钢铁机床 (零重复!)
     "d07_iceway_anime_v1": {"mode": "native"},                # 0.0s = 极寒蓝冰大道泼水成膜滑运巨石 (零重复!)
+    # Batch 2 — All 6 engineered natively with explosive 0.00s first screen (ZERO swaps, ZERO repeats!)
+    "b2_01_qiantang_anime_v1":    {"mode": "native"},
+    "b2_02_majun_anime_v1":       {"mode": "native"},
+    "b2_03_yingxian_anime_v1":    {"mode": "native"},
+    "b2_04_sweetpotato_anime_v1": {"mode": "native"},
+    "b2_05_shenhai_anime_v1":     {"mode": "native"},
+    "b2_06_houdebang_anime_v1":   {"mode": "native"},
+    # Batch 3 — All 6 engineered natively with 0.00s 100m monster assault (ZERO swaps, ZERO repeats!)
+    "b3_01_tuyouyou_anime_v1":    {"mode": "native"},
+    "b3_02_hairui_anime_v1":      {"mode": "native"},
+    "b3_03_panjixun_anime_v1":    {"mode": "native"},
+    "b3_04_silvervault_anime_v1": {"mode": "native"},
+    "b3_05_lingqu_anime_v1":      {"mode": "native"},
+    "b3_06_hongqiqu_anime_v1":    {"mode": "native"},
 }
 
 # Signature 3-line Golden Heritage Ending Plaque (Shot 10 cinematic hold) — exact G41 gold standard!
@@ -100,6 +128,20 @@ FINALE_HERITAGE_CARD = {
     "g48_anime_v1": ("1746年 · 台北故宫馆藏书画档案", "「错盖五十五章，反护千年留白」"),
     "d04_yichang_anime_v1": ("1938年 · 卢作孚宜昌大撤退档案", "「四十天抢运中国工业火种」"),
     "d07_iceway_anime_v1": ("明万历《两宫鼎建记》 · 2013 PNAS 实证", "「七十公里泼水成冰」"),
+    # Batch 2 Golden Heritage Ending Plaques
+    "b2_01_qiantang_anime_v1":    ("1937年12月23日 · 钱塘江大桥档案", "「抗战必胜，此桥必复」"),
+    "b2_02_majun_anime_v1":       ("约235年 · 《三国志》注引《傅子》", "「空言不如试之易效」"),
+    "b2_03_yingxian_anime_v1":    ("1056年 · 梁思成《应县木塔调查报告》", "「以柔克刚，五十四种斗拱卸千钧」"),
+    "b2_04_sweetpotato_anime_v1": ("1593年 · 明《金薯传习录》档案", "「一根吸水缆，救活亿万苍生」"),
+    "b2_05_shenhai_anime_v1":     ("1823—1835 · 清代自贡燊海井档案", "「十三年竹绳铁锉，凿穿人类首个千米深井」"),
+    "b2_06_houdebang_anime_v1":   ("1926—1933 · 永利碱厂与美国化学会档案", "「宁掀垄断桌，不赚封口钱」"),
+    # Batch 3 Golden Heritage Ending Plaques
+    "b3_01_tuyouyou_anime_v1":    ("1971—1972 · 523项目与诺贝尔奖档案", "「青蒿一握，以水二升渍，绞取汁」"),
+    "b3_02_hairui_anime_v1":      ("1566年 · 《明史·海瑞传》原档", "「市一棺，诀妻子，待罪于朝」"),
+    "b3_03_panjixun_anime_v1":    ("1565—1592 · 明潘季驯《河防一览》", "「以堤束水，以水攻沙」"),
+    "b3_04_silvervault_anime_v1": ("1843年 · 第一历史档案馆《清宣宗实录》", "「严防小卒，难防监守巨蠹」"),
+    "b3_05_lingqu_anime_v1":      ("公元前214年 · 《史记》与灵渠遗址档案", "「一铧劈双江，战船翻五岭」"),
+    "b3_06_hongqiqu_anime_v1":    ("1960—1969 · 林州市档案馆红旗渠全宗", "「绝壁系孤绳，劈出人工天河」"),
 }
 
 _TTS_DISPLAY_FIXES = [
@@ -127,6 +169,48 @@ _TTS_DISPLAY_FIXES = [
     ("一九七五年", "1975年"),
     ("一九七九年", "1979年"),
     ("二零零二年", "2002年"),
+    ("深海井", "燊海井"),
+    ("曹瑞", "曹叡"),
+    ("硬县", "应县"),
+    ("一零五六年", "1056年"),
+    ("一五九三年", "1593年"),
+    ("一八三五年", "1835年"),
+    ("一九二六年", "1926年"),
+    ("一九三三年", "1933年"),
+    ("一九三四年", "1934年"),
+    ("一九三七年", "1937年"),
+    ("一九五三年", "1953年"),
+    ("一千零一米", "1001米"),
+    ("两百三十五年", "235年"),
+    # Batch 3 Red-Team verified TTS phonetic locks & numeral normalizations
+    ("二升字", "二升渍"),
+    ("虐疾", "疟疾"),
+    ("抗虐", "抗疟"),
+    ("鼠虐", "鼠疟"),
+    ("治安书", "治安疏"),
+    ("奏书", "奏疏"),
+    ("照狱", "诏狱"),
+    ("潘季训", "潘季驯"),
+    ("吕堤", "缕堤"),
+    ("淤涩", "淤塞"),
+    ("滑嘴", "铧嘴"),
+    ("抖门", "陡门"),
+    ("人羊成", "任羊成"),
+    ("总赣渠", "总干渠"),
+    ("赣支渠", "干支渠"),
+    ("钢千", "钢钎"),
+    ("公元前二一四年", "公元前214年"),
+    ("一五六六年", "1566年"),
+    ("一八四三年", "1843年"),
+    ("一九六零年", "1960年"),
+    ("一九六九年", "1969年"),
+    ("一九七二年", "1972年"),
+    ("两千余方", "2000余方"),
+    ("一千五百公里", "1500公里"),
+    ("七十点六公里", "70.6公里"),
+    ("九百二十五万两", "925万两"),
+    ("一百九十次", "190次"),
+    ("一百九十一号", "191号"),
 ]
 
 
@@ -156,6 +240,22 @@ _ATOMIC_PROPER_NOUNS = [
     "上林苑", "曼陀罗", "冰滑道", "密押诗", "白鹿皮", "铜钱", "假画", "真迹",
     "敦刻尔克", "兵工厂", "枯水期", "润滑水膜", "摩擦学", "白血病", "特效药",
     "狂盖", "硬把", "强卖", "抢运", "泼水", "结印", "玉玺", "诸侯", "朝廷", "国宝",
+    # Batch 2 atomic proper nouns & compound terms
+    "钱塘江大桥", "南京工兵学校", "金薯传习录", "美国化学会", "自贡燊海井",
+    "马钧指南车", "万国博览会", "应县木塔", "纯碱制造", "永利碱厂",
+    "差速补偿", "楠竹篾绳", "天津塘沽", "茅以升", "梁思成", "陈振龙",
+    "陈经纶", "金学曾", "侯德榜", "索尔维", "红三角", "高堂隆", "秦朗",
+    "三国志", "卓筒井", "番薯藤", "射水法", "释迦塔", "燊海井", "指南车",
+    "曹叡", "马钧", "吕宋", "斗拱", "榫卯", "斜撑", "纯碱", "流沙",
+    "以柔克刚", "瞒天过海", "闻风丧胆", "目瞪口呆", "纹丝不动", "屹立不倒",
+    "1001.42米", "200余发", "89天",
+    # Batch 3 atomic proper nouns & compound terms
+    "肘后备急方", "清宣宗实录", "三十六道陡门", "定郡王载铨", "束水攻沙",
+    "蓄清刷黄", "河防一览", "户部银库", "三七分流", "大小天平", "凌空除险",
+    "青蒿素", "屠呦呦", "潘季驯", "治安疏", "红旗渠", "任羊成", "总干渠",
+    "干支渠", "葛洪", "海瑞", "嘉靖", "史禄", "灵渠", "铧嘴", "陡门",
+    "缕堤", "遥堤", "格堤", "惟勤", "监守自盗", "五体投地", "天罗地网",
+    "70.6公里", "1500公里", "925万两", "191号", "190次", "2000余方",
 ]
 
 _ATOM_RE = re.compile(
